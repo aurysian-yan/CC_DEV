@@ -1,0 +1,27 @@
+{
+  "item": {
+    "id": "",
+    "restype": "watchface",
+    "name": "CreatorConsole 测试资源",
+    "description": "Anything....",
+    "preview": [
+      "media/Frame 427321402.png"
+    ],
+    "icon": "media/Frame 427321271.png",
+    "cover": "media/Frame 427321402.png",
+    "author": [
+      {
+        "name": "AstralSight Studios",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/Frame 427321271.png"
+    }
+  },
+  "ext": {}
+}
